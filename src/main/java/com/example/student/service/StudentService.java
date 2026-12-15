@@ -40,7 +40,7 @@ public class StudentService {
         }
         return studentRepository.save(student);
     }
-
+// Transaction öğrebilecek 
     public Student updateStudent(Long id, Student studentDetails) {
         Student existingStudent = getStudentById(id);
 
